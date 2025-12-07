@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn>=1.2.0
+notebook
+matplotlib
+seaborn
